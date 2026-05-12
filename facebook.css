@@ -1,0 +1,163 @@
+*{
+    padding: 0;
+    margin: 0;
+   box-sizing: border-box;
+}
+
+.structure{
+    background: rgb(255, 255, 255);
+    display: grid;
+
+    grid-template-columns: 50% 50%;
+    grid-template-areas: "head main"
+    "footer footer";
+
+    grid-template-rows: 100vh 6vh;
+}
+
+header{
+    border: solid .1px black;
+    background:rgb(255, 255, 255);
+    grid-area: head;
+    
+
+    p{
+        color: rgb(101, 101, 247);
+        
+    }
+    
+}
+.txt{
+    font-size: xx-large;
+    font-style: oblique;
+}
+
+.line{
+    border: solid x black;
+    height: 100%;   
+    width: auto;
+}
+
+main{
+
+    background: rgb(255, 255, 255);
+    grid-area: main;
+    align-items: center;
+    display: flex;
+    justify-content:center;
+    flex-direction: column ;
+    gap: 2vh;
+
+    /* h3{
+        color: blue;
+    } */
+}
+
+
+footer{
+   
+    grid-area: footer;
+    background: gray;
+    text-align: center;
+
+    ul{
+        display: flex;
+        justify-content: space-evenly;
+        list-style: none;
+        font-style:inherit;
+        font-weight: bold;
+    }
+}
+
+input{
+    border: solid .1px rgb(0, 0, 0);
+    height: 50px;
+    width: 600px;
+    border-radius: 10px;
+    background: white;
+
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.left, .right {
+    width: 90%;
+    padding: px;
+}
+.left{
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    border-radius: 20px;
+    width: 10px;
+}
+
+.fc{
+    display: flex;
+    
+    margin: 15vh -7vh;
+}
+
+button{
+
+    border: none;
+    width:600px;
+    height: 40px;
+    background: rgb(67, 67, 255);
+    color: aliceblue;
+    border-radius: 20px;
+
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+img{
+    display: flex;
+    margin: 6vh;
+}
+
+.create{
+    margin: 10vh;
+    border: solid .1px rgb(39, 39, 255);
+    color: rgb(69, 69, 255);
+    border-radius: 30px;
+    text-align: center;
+
+}
+
+.create::placeholder{
+    color: rgb(66, 66, 255);
+    font-weight:100;
+
+}
+
+.search::placeholder{
+    font-weight: bold;
+    font-size: medium;
+}
+
+.password::placeholder{
+    font-weight: bolder;
+    font-size: medium;
+}
+
+.search:hover{
+    border: solid 2px black;
+   background-color: rgb(162, 171, 255);
+
+}
+
+.password:hover{
+    border: solid 1px black;
+   background-color: rgb(162, 171, 255);
+
+}
+    
+
+
